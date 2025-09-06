@@ -1,0 +1,28 @@
+{
+  "posts": [
+    {
+      "id": "1",
+      "title": "Games dan Book",
+      "body": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Eius labore odio, ducimus quo blanditiis excepturi accusantium a sed tempora, non quos voluptatem repellendus at quae quaerat odit harum placeat nostrum consectetur iusto! Doloremque eveniet facere facilis. Natus eligendi officia porro.",
+      "created_at": "08/08/2025"
+    },
+    {
+      "id": "2",
+      "title": "Coding",
+      "body": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Eius labore odio, ducimus quo blanditiis excepturi accusantium a sed tempora, non quos voluptatem repellendus at quae quaerat odit harum placeat nostrum consectetur iusto! Doloremque eveniet facere facilis. Natus eligendi officia porro.",
+      "created_at": "08/25/2025"
+    },
+    {
+      "id": "4",
+      "title": "Sport",
+      "body": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Eius labore odio, ducimus quo blanditiis excepturi accusantium a sed tempora, non quos voluptatem repellendus at quae quaerat odit harum placeat nostrum consectetur iusto! Doloremque eveniet facere facilis. Natus eligendi officia porro.",
+      "created_at": "08/25/2025"
+    },
+    {
+      "id": "de97",
+      "title": "Food And Drink",
+      "body": "lorem ipsum donor sit amet lorem ipsum donor sit amet lorem ipsum donor sit amet",
+      "created_at": "9/6/2025"
+    }
+  ]
+}
